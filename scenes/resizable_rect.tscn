@@ -1,0 +1,25 @@
+[gd_scene load_steps=3 format=3 uid="uid://d13ti3481cg5o"]
+
+[ext_resource type="Texture2D" uid="uid://djnroxojqckyb" path="res://assets/Untitled_Artwork 264.png" id="1_jr16j"]
+[ext_resource type="Script" uid="uid://budg6e7b2alab" path="res://scripts/resizable_rect.gd" id="2_twg08"]
+
+[node name="ResizableRect" type="TextureRect"]
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("1_jr16j")
+expand_mode = 1
+stretch_mode = 5
+script = ExtResource("2_twg08")
+
+[node name="ResizeHandle" type="Control" parent="."]
+custom_minimum_size = Vector2(500, 200)
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -40.0
+grow_horizontal = 0
+grow_vertical = 0

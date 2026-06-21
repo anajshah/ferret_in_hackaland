@@ -11,5 +11,10 @@ config_version=5
 [application]
 
 config/name="ferret in wonderland"
+run/main_scene="uid://c27kvf4mdqr7k"
 config/features=PackedStringArray("4.5", "Forward Plus")
 config/icon="res://icon.svg"
+
+[display]
+
+window/stretch/mode="canvas_items"

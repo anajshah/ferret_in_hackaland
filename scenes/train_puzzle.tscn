@@ -1,0 +1,337 @@
+[gd_scene load_steps=23 format=3 uid="uid://dq0dneaj40xpb"]
+
+[ext_resource type="PackedScene" uid="uid://xsisa6tvyarj" path="res://scenes/ferret.tscn" id="1_r3h3g"]
+[ext_resource type="Texture2D" uid="uid://cp5ht3nvtaevu" path="res://assets/Untitled_Artwork 253.png" id="2_a07d3"]
+[ext_resource type="Texture2D" uid="uid://b7irf506a7q6p" path="res://assets/Untitled_Artwork 252.png" id="2_t0p7q"]
+[ext_resource type="Texture2D" uid="uid://dr8gv44n7w82b" path="res://assets/Untitled_Artwork 254.png" id="4_a07d3"]
+[ext_resource type="Texture2D" uid="uid://bv8jtwajad3dw" path="res://assets/Untitled_Artwork 255.png" id="5_e6muu"]
+[ext_resource type="FontFile" uid="uid://cfxtjmljdm3fj" path="res://assets/fonts/OrangeAvenueDEMO-Regular.otf" id="6_bhit6"]
+[ext_resource type="Texture2D" uid="uid://dxhm0bposokui" path="res://assets/Untitled_Artwork 257.png" id="7_bhit6"]
+[ext_resource type="Texture2D" uid="uid://dfmlq3wr6r03n" path="res://assets/Untitled_Artwork 258.png" id="8_pe4wh"]
+[ext_resource type="Texture2D" uid="uid://dke2fxxsgc5du" path="res://assets/Untitled_Artwork 259.png" id="9_gh7a5"]
+[ext_resource type="Texture2D" uid="uid://bqonptdwlyl2k" path="res://assets/Untitled_Artwork 260.png" id="10_iqr4q"]
+[ext_resource type="PackedScene" uid="uid://d13ti3481cg5o" path="res://scenes/resizable_rect.tscn" id="11_gh7a5"]
+[ext_resource type="Script" uid="uid://dhf3pbf8p81w2" path="res://scenes/nine_patch_rect.gd" id="12_3tu3f"]
+[ext_resource type="Texture2D" uid="uid://cmac68d7i8bwc" path="res://assets/scene_images/IMG_2781.png" id="13_nl87c"]
+[ext_resource type="FontFile" uid="uid://bpobl17baold" path="res://assets/fonts/mochibop.bold-demo.ttf" id="14_rha7e"]
+[ext_resource type="Texture2D" uid="uid://ct385t75micty" path="res://assets/Untitled_Artwork 266.png" id="15_nl87c"]
+[ext_resource type="Script" uid="uid://whndy4ds12v1" path="res://scenes/button.gd" id="15_rha7e"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_r3h3g"]
+distance = -207.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_rha7e"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_pimeb"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_y1klc"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_21bcb"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_gkxos"]
+
+[node name="train_puzzle" type="Node2D"]
+
+[node name="background" type="Node" parent="."]
+
+[node name="UntitledArtwork252" type="Sprite2D" parent="background"]
+position = Vector2(-244.66394, -892)
+scale = Vector2(1.1962367, 1.1962365)
+texture = ExtResource("2_t0p7q")
+
+[node name="UntitledArtwork253" type="Sprite2D" parent="background"]
+position = Vector2(2460, -891)
+scale = Vector2(1.1962367, 1.1962365)
+texture = ExtResource("2_t0p7q")
+
+[node name="UntitledArtwork254" type="Sprite2D" parent="background"]
+position = Vector2(5170.336, -892)
+scale = Vector2(1.1962367, 1.1962365)
+texture = ExtResource("2_t0p7q")
+
+[node name="UntitledArtwork255" type="Sprite2D" parent="background"]
+position = Vector2(7875, -891)
+scale = Vector2(1.1962367, 1.1962365)
+texture = ExtResource("2_t0p7q")
+
+[node name="UntitledArtwork256" type="Sprite2D" parent="background"]
+position = Vector2(-5659.664, -892)
+scale = Vector2(1.1962367, 1.1962365)
+texture = ExtResource("2_t0p7q")
+
+[node name="UntitledArtwork257" type="Sprite2D" parent="background"]
+position = Vector2(-2955, -891)
+scale = Vector2(1.1962367, 1.1962365)
+texture = ExtResource("2_t0p7q")
+
+[node name="Node" type="Node" parent="."]
+
+[node name="UntitledArtwork253" type="Sprite2D" parent="Node"]
+position = Vector2(5507, 790)
+scale = Vector2(1.2277141, 1)
+texture = ExtResource("2_a07d3")
+
+[node name="UntitledArtwork254" type="Sprite2D" parent="Node"]
+position = Vector2(8288, 791)
+scale = Vector2(1.2277141, 1)
+texture = ExtResource("2_a07d3")
+
+[node name="UntitledArtwork255" type="Sprite2D" parent="Node"]
+position = Vector2(-3465, 781)
+scale = Vector2(1.2277141, 1)
+texture = ExtResource("2_a07d3")
+
+[node name="UntitledArtwork256" type="Sprite2D" parent="Node"]
+position = Vector2(-6168, 773)
+scale = Vector2(1.2277141, 1)
+texture = ExtResource("2_a07d3")
+
+[node name="UntitledArtwork257" type="Sprite2D" parent="Node"]
+position = Vector2(-683, 788)
+scale = Vector2(1.2277141, 1)
+texture = ExtResource("2_a07d3")
+
+[node name="UntitledArtwork258" type="Sprite2D" parent="Node"]
+position = Vector2(2413, 789)
+scale = Vector2(1.5072818, 1)
+texture = ExtResource("2_a07d3")
+
+[node name="ferret" parent="." instance=ExtResource("1_r3h3g")]
+top_level = true
+
+[node name="Camera2D" type="Camera2D" parent="ferret"]
+offset = Vector2(0, -700)
+zoom = Vector2(0.3, 0.3)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+shape = SubResource("WorldBoundaryShape2D_r3h3g")
+
+[node name="Node2" type="Node" parent="."]
+
+[node name="UntitledArtwork254" type="Sprite2D" parent="Node2"]
+position = Vector2(1131.5, -903.8434)
+scale = Vector2(1.1525538, 1.1525537)
+texture = ExtResource("4_a07d3")
+
+[node name="UntitledArtwork255" type="Sprite2D" parent="Node2"]
+position = Vector2(3875, -903.8434)
+scale = Vector2(1.1525538, 1.1525537)
+texture = ExtResource("4_a07d3")
+
+[node name="UntitledArtwork256" type="Sprite2D" parent="Node2"]
+position = Vector2(6549, -903.8434)
+scale = Vector2(1.1525538, 1.1525537)
+texture = ExtResource("4_a07d3")
+
+[node name="UntitledArtwork257" type="Sprite2D" parent="Node2"]
+position = Vector2(-1636, -903.8434)
+scale = Vector2(1.1525538, 1.1525537)
+texture = ExtResource("4_a07d3")
+
+[node name="UntitledArtwork258" type="Sprite2D" parent="Node2"]
+position = Vector2(-4325, -903.8434)
+scale = Vector2(1.1525538, 1.1525537)
+texture = ExtResource("4_a07d3")
+
+[node name="UntitledArtwork259" type="Sprite2D" parent="Node2"]
+position = Vector2(-6953, -903.8434)
+scale = Vector2(1.1525538, 1.1525537)
+texture = ExtResource("4_a07d3")
+
+[node name="Node3" type="Node" parent="."]
+
+[node name="UntitledArtwork255" type="Sprite2D" parent="Node3"]
+position = Vector2(-1423.0001, -710.00006)
+scale = Vector2(0.22729498, 0.22729498)
+texture = ExtResource("5_e6muu")
+
+[node name="UntitledArtwork256" type="Sprite2D" parent="Node3"]
+position = Vector2(1340.9996, -710.00006)
+scale = Vector2(0.22729498, 0.22729498)
+texture = ExtResource("5_e6muu")
+
+[node name="UntitledArtwork257" type="Sprite2D" parent="Node3"]
+position = Vector2(4090, -706.00006)
+scale = Vector2(0.22729498, 0.22729498)
+texture = ExtResource("5_e6muu")
+
+[node name="UntitledArtwork258" type="Sprite2D" parent="Node3"]
+position = Vector2(6765.7495, -704.24994)
+scale = Vector2(0.22729498, 0.22729498)
+texture = ExtResource("5_e6muu")
+
+[node name="UntitledArtwork259" type="Sprite2D" parent="Node3"]
+position = Vector2(-4120, -710.00006)
+scale = Vector2(0.22729498, 0.22729498)
+texture = ExtResource("5_e6muu")
+
+[node name="UntitledArtwork260" type="Sprite2D" parent="Node3"]
+position = Vector2(-6743.0005, -710.00006)
+scale = Vector2(0.22729498, 0.22729498)
+texture = ExtResource("5_e6muu")
+
+[node name="Node4" type="Node" parent="."]
+
+[node name="Label" type="Label" parent="Node4"]
+offset_left = -6762.0
+offset_top = -782.0
+offset_right = -6722.0
+offset_bottom = -602.0
+theme_override_fonts/font = ExtResource("6_bhit6")
+theme_override_font_sizes/font_size = 128
+text = "1"
+
+[node name="Label2" type="Label" parent="Node4"]
+offset_left = -4142.0
+offset_top = -781.0
+offset_right = -4067.0
+offset_bottom = -601.0
+theme_override_fonts/font = ExtResource("6_bhit6")
+theme_override_font_sizes/font_size = 128
+text = "2"
+
+[node name="Label3" type="Label" parent="Node4"]
+offset_left = -1445.0
+offset_top = -778.0
+offset_right = -1369.0
+offset_bottom = -598.0
+theme_override_fonts/font = ExtResource("6_bhit6")
+theme_override_font_sizes/font_size = 128
+text = "3"
+
+[node name="Label4" type="Label" parent="Node4"]
+offset_left = 1312.0
+offset_top = -782.0
+offset_right = 1485.0
+offset_bottom = -602.0
+theme_override_fonts/font = ExtResource("6_bhit6")
+theme_override_font_sizes/font_size = 128
+text = "4"
+
+[node name="Label5" type="Label" parent="Node4"]
+offset_left = 4061.0
+offset_top = -782.0
+offset_right = 4234.0
+offset_bottom = -602.0
+theme_override_fonts/font = ExtResource("6_bhit6")
+theme_override_font_sizes/font_size = 128
+text = "5"
+
+[node name="Label6" type="Label" parent="Node4"]
+offset_left = 6732.0
+offset_top = -782.0
+offset_right = 6905.0
+offset_bottom = -602.0
+theme_override_fonts/font = ExtResource("6_bhit6")
+theme_override_font_sizes/font_size = 128
+text = "6"
+
+[node name="Node5" type="Node" parent="."]
+
+[node name="UntitledArtwork257" type="Sprite2D" parent="Node5"]
+position = Vector2(4747.0005, -1237)
+scale = Vector2(0.7426757, 0.7426757)
+texture = ExtResource("7_bhit6")
+
+[node name="UntitledArtwork258" type="Sprite2D" parent="Node5"]
+position = Vector2(8239.251, -1115.75)
+scale = Vector2(0.63256794, 0.6472168)
+texture = ExtResource("8_pe4wh")
+
+[node name="UntitledArtwork259" type="Sprite2D" parent="Node5"]
+position = Vector2(2962, -846)
+scale = Vector2(0.7246094, 0.7705078)
+texture = ExtResource("9_gh7a5")
+
+[node name="UntitledArtwork260" type="Sprite2D" parent="Node5"]
+position = Vector2(-1059, -1095)
+scale = Vector2(0.62939453, 0.6513672)
+texture = ExtResource("10_iqr4q")
+
+[node name="UntitledArtwork261" type="Sprite2D" parent="Node5"]
+position = Vector2(-5133.0005, -1062.0001)
+scale = Vector2(0.6025392, 0.5820313)
+texture = ExtResource("8_pe4wh")
+
+[node name="UntitledArtwork262" type="Sprite2D" parent="Node5"]
+position = Vector2(-2575.0002, -886.00006)
+scale = Vector2(0.70214844, 0.7036133)
+texture = ExtResource("9_gh7a5")
+
+[node name="UntitledArtwork263" type="Sprite2D" parent="Node5"]
+position = Vector2(1173, -1161.0001)
+rotation = -2.8165233
+scale = Vector2(0.5900855, 0.57849866)
+texture = ExtResource("8_pe4wh")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="Node6" type="Node" parent="."]
+
+[node name="ResizableRect" parent="Node6" instance=ExtResource("11_gh7a5")]
+offset_left = 202.0
+offset_top = -195.0
+offset_right = 242.0
+offset_bottom = -155.0
+
+[node name="CanvasLayer2" type="CanvasLayer" parent="."]
+
+[node name="NinePatchRect" type="NinePatchRect" parent="CanvasLayer2"]
+offset_left = -14.0
+offset_top = -359.0
+offset_right = 1139.0
+offset_bottom = 289.0
+script = ExtResource("12_3tu3f")
+
+[node name="Img2781" type="Sprite2D" parent="CanvasLayer2/NinePatchRect"]
+position = Vector2(575, 536.625)
+scale = Vector2(0.9531953, 0.8815791)
+texture = ExtResource("13_nl87c")
+
+[node name="Label" type="Label" parent="CanvasLayer2/NinePatchRect"]
+layout_mode = 0
+offset_left = 147.0
+offset_top = 506.0
+offset_right = 1001.0
+offset_bottom = 613.0
+theme_override_colors/font_color = Color(0.1764706, 0.17254902, 0.14901961, 1)
+theme_override_fonts/font = ExtResource("14_rha7e")
+theme_override_font_sizes/font_size = 32
+
+[node name="CanvasLayer3" type="CanvasLayer" parent="."]
+layer = 2
+
+[node name="UntitledArtwork266" type="Sprite2D" parent="CanvasLayer3"]
+position = Vector2(1041.0001, 566.00006)
+scale = Vector2(0.06420895, 0.06420895)
+texture = ExtResource("15_nl87c")
+
+[node name="Button" type="Button" parent="CanvasLayer3"]
+custom_minimum_size = Vector2(100, 100)
+offset_left = 993.0
+offset_top = 516.0
+offset_right = 1097.0
+offset_bottom = 611.0
+theme_override_colors/font_color = Color(0.8745098, 0.8745098, 0.8745098, 0)
+theme_override_colors/font_focus_color = Color(0.9490196, 0.9490196, 0.9490196, 0)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_hover_color = Color(0.9490196, 0.9490196, 0.9490196, 0)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/font_disabled_color = Color(0.8745098, 0.8745098, 0.8745098, 0)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 0)
+theme_override_colors/icon_normal_color = Color(1, 1, 1, 0)
+theme_override_colors/icon_focus_color = Color(1, 1, 1, 0)
+theme_override_colors/icon_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/icon_hover_color = Color(1, 1, 1, 0)
+theme_override_colors/icon_hover_pressed_color = Color(1, 1, 1, 0)
+theme_override_colors/icon_disabled_color = Color(1, 1, 1, 0)
+theme_override_styles/normal = SubResource("StyleBoxEmpty_rha7e")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_pimeb")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_y1klc")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_21bcb")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gkxos")
+script = ExtResource("15_rha7e")
+
+[connection signal="pressed" from="CanvasLayer3/Button" to="CanvasLayer3/Button" method="_on_pressed"]

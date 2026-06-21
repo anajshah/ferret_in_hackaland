@@ -1,0 +1,44 @@
+[gd_scene load_steps=4 format=3 uid="uid://bybekqmvbghg"]
+
+[ext_resource type="Script" uid="uid://cenaefquwa248" path="res://nine_patch_rect.gd" id="1_a1nob"]
+[ext_resource type="Texture2D" uid="uid://cmac68d7i8bwc" path="res://assets/scene_images/IMG_2781.png" id="2_c67n7"]
+[ext_resource type="FontFile" uid="uid://bpobl17baold" path="res://assets/fonts/mochibop.bold-demo.ttf" id="3_x68bv"]
+
+[node name="ending_canvas" type="Node2D"]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="NinePatchRect" type="NinePatchRect" parent="CanvasLayer"]
+offset_right = 1153.0
+offset_bottom = 651.0
+script = ExtResource("1_a1nob")
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/NinePatchRect"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -574.5
+offset_top = -329.0
+offset_right = 574.5
+offset_bottom = 318.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 5
+
+[node name="Img2781" type="Sprite2D" parent="CanvasLayer/NinePatchRect"]
+position = Vector2(575, 536.625)
+scale = Vector2(0.9531953, 0.8815791)
+texture = ExtResource("2_c67n7")
+
+[node name="Label" type="Label" parent="CanvasLayer/NinePatchRect"]
+layout_mode = 0
+offset_left = 147.0
+offset_top = 506.0
+offset_right = 1001.0
+offset_bottom = 613.0
+theme_override_colors/font_color = Color(0.1764706, 0.17254902, 0.14901961, 1)
+theme_override_fonts/font = ExtResource("3_x68bv")
+theme_override_font_sizes/font_size = 32
